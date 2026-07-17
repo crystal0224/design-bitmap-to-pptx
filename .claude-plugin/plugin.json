@@ -1,0 +1,17 @@
+{
+  "name": "design-bitmap-to-pptx",
+  "version": "1.0.0",
+  "description": "디자인 비트맵을 편집 가능한 네이티브 PPTX로 재현: 픽셀 실측→OCR 합의→python-pptx 킷 조립→lint→블렌드 대조→독립 검증 게이트. macOS 전용.",
+  "author": {
+    "name": "crystal0224"
+  },
+  "license": "MIT",
+  "keywords": [
+    "pptx",
+    "ocr",
+    "design",
+    "python-pptx",
+    "macos",
+    "korean"
+  ]
+}
